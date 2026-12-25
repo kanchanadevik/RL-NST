@@ -48,7 +48,3 @@ CIFAR-10 is downloaded automatically. For PlantVillage, pass the folder with the
 ## Measures
 
 Content loss (instance-normalised features at relu3_1 and relu4_1), style loss (relative mean and standard deviation distance over four layers), Gram loss (relative Frobenius distance), SSIM (11 x 11 Gaussian window), diversity (one minus the mean pairwise cosine similarity of the relu4_1 features of the outputs for the four styles of one content image), and two held-out measures computed with an ImageNet ResNet-18.
-
-## Licence
-
-MIT.
